@@ -2,7 +2,7 @@
 Python dashboard for automated HPLC baseline correction, peak deconvolution, and ICH Q2 analytical method validation.
 # 🧬 Enterprise Topical QSAR & ADMET Platform
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://topical-qsar-admet.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 
 An elite computational chemistry platform engineered for pharmaceutical and cosmeceutical formulation R&D. This application maps molecular topology directly to physical formulation requirements, automating API screening, 3D conformer generation, and structural similarity targeting. 
