@@ -7,7 +7,7 @@ Python dashboard for automated HPLC baseline correction, peak deconvolution, and
 
 An elite computational chemistry platform engineered for pharmaceutical and cosmeceutical formulation R&D. This application maps molecular topology directly to physical formulation requirements, automating API screening, 3D conformer generation, and structural similarity targeting. 
 
-By running `tree_method='hist'`, the underlying XGBoost regressors are configured to hook into `LD_LIBRARY_PATH` CUDA 12.8/13.3 environments, enabling GPU-accelerated batch processing. Once an API library clears this ADMET pipeline, lead candidates are perfectly primed for downstream target-based molecular docking using programs like Gnina, or complex binding simulations via UCSF MODELLER.
+By running `tree_method='hist'`, the underlying XGBoost regressors are configured to hook into the installed CUDA toolkit in the environment, enabling GPU-accelerated batch processing. Once an API library clears this ADMET pipeline, lead candidates are perfectly primed for downstream target-based molecular docking, or complex binding simulations.
 
 ## 💡 Industrial Architecture & Capabilities
 *   **Morgan Fingerprint (Tanimoto) Lead Optimization:** High-Throughput Screening (HTS) allows chemists to define a reference scaffold and automatically sort massive CSV libraries by structural Tanimoto similarity to discover novel, unpatented alternatives.
