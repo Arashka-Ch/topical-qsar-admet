@@ -18,7 +18,7 @@ By running `tree_method='hist'`, the underlying XGBoost regressors are configure
 
 ## 🚀 Deployment Operations
 
-**1. Clone the repository**
+**1. Clone the Repository**
 ```bash
 git clone https://github.com/Arashka-Ch/topical-qsar-admet.git
 cd topical-qsar-admet
