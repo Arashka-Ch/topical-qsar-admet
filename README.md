@@ -1,5 +1,3 @@
-# topical-qsar-admet
-Python dashboard for automated HPLC baseline correction, peak deconvolution, and ICH Q2 analytical method validation.
 # 🧬 Enterprise Topical QSAR & ADMET Platform
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://topical-qsar-admet.streamlit.app/)
